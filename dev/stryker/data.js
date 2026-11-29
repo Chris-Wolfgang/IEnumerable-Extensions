@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795356634322,
+  "lastUpdate": 1795932960762,
   "repoUrl": "https://github.com/Chris-Wolfgang/IEnumerable-Extensions",
   "entries": {
     "Mutation score": [
@@ -210,6 +210,33 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/Chris-Wolfgang/IEnumerable-Extensions/commit/db6b7cac5862260f30412990fff47f16e41d70f2"
         },
         "date": 1795356629729,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "Mutation score (tests/Wolfgang.Extensions.IEnumerable.Tests.Unit)",
+            "value": 100,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Chris Wolfgang",
+            "username": "Chris-Wolfgang",
+            "email": "210299580+Chris-Wolfgang@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "af07b48913966a2595908a08f071395059a7e2b8",
+          "message": "build: suppress the System.IO.Hashing unsupported-TFM build message (#713) (#715)\n\nSourceLink 11.0.100 pulls System.IO.Hashing 11.0.0, whose buildTransitive\ntargets print \"doesn't support net8.0\" on every build of net8.0 and older\ntargets. Set SuppressTfmSupportBuildWarnings in Directory.Build.props.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-11-28T15:53:28Z",
+          "url": "https://github.com/Chris-Wolfgang/IEnumerable-Extensions/commit/af07b48913966a2595908a08f071395059a7e2b8"
+        },
+        "date": 1795932957550,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
