@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795932960762,
+  "lastUpdate": 1796537720466,
   "repoUrl": "https://github.com/Chris-Wolfgang/IEnumerable-Extensions",
   "entries": {
     "Mutation score": [
@@ -237,6 +237,33 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/Chris-Wolfgang/IEnumerable-Extensions/commit/af07b48913966a2595908a08f071395059a7e2b8"
         },
         "date": 1795932957550,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "Mutation score (tests/Wolfgang.Extensions.IEnumerable.Tests.Unit)",
+            "value": 100,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Chris Wolfgang",
+            "username": "Chris-Wolfgang",
+            "email": "210299580+Chris-Wolfgang@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "e7810905a4edd0a2fc014b17cbfda09db37f5225",
+          "message": "build(deps): bump the net8.0+ xunit.runner.visualstudio refs to 4.0.2 (#728)\n\nDependabot never offers this bump because the Unit project also targets\n.NET Framework. Older-slot pins (2.8.2, 2.4.5) are unchanged.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-05T16:16:35Z",
+          "url": "https://github.com/Chris-Wolfgang/IEnumerable-Extensions/commit/e7810905a4edd0a2fc014b17cbfda09db37f5225"
+        },
+        "date": 1796537717512,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
