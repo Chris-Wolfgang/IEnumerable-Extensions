@@ -102,6 +102,22 @@ references:
   fullName.vb: Wolfgang.Extensions.IEnumerable.IEnumerableExtensions.None(Of T)(System.Collections.Generic.IEnumerable(Of T), System.Func(Of T, Boolean))
   nameWithType: IEnumerableExtensions.None<T>(IEnumerable<T>?, Func<T, bool>)
   nameWithType.vb: IEnumerableExtensions.None(Of T)(IEnumerable(Of T), Func(Of T, Boolean))
+- uid: Wolfgang.Extensions.IEnumerable.IEnumerableExtensions.Partition*
+  name: Partition
+  href: api/Wolfgang.Extensions.IEnumerable.IEnumerableExtensions.html#Wolfgang_Extensions_IEnumerable_IEnumerableExtensions_Partition_
+  commentId: Overload:Wolfgang.Extensions.IEnumerable.IEnumerableExtensions.Partition
+  isSpec: "True"
+  fullName: Wolfgang.Extensions.IEnumerable.IEnumerableExtensions.Partition
+  nameWithType: IEnumerableExtensions.Partition
+- uid: Wolfgang.Extensions.IEnumerable.IEnumerableExtensions.Partition``1(System.Collections.Generic.IEnumerable{``0},System.Int32)
+  name: Partition<T>(IEnumerable<T>?, int)
+  href: api/Wolfgang.Extensions.IEnumerable.IEnumerableExtensions.html#Wolfgang_Extensions_IEnumerable_IEnumerableExtensions_Partition__1_System_Collections_Generic_IEnumerable___0__System_Int32_
+  commentId: M:Wolfgang.Extensions.IEnumerable.IEnumerableExtensions.Partition``1(System.Collections.Generic.IEnumerable{``0},System.Int32)
+  name.vb: Partition(Of T)(IEnumerable(Of T), Integer)
+  fullName: Wolfgang.Extensions.IEnumerable.IEnumerableExtensions.Partition<T>(System.Collections.Generic.IEnumerable<T>?, int)
+  fullName.vb: Wolfgang.Extensions.IEnumerable.IEnumerableExtensions.Partition(Of T)(System.Collections.Generic.IEnumerable(Of T), Integer)
+  nameWithType: IEnumerableExtensions.Partition<T>(IEnumerable<T>?, int)
+  nameWithType.vb: IEnumerableExtensions.Partition(Of T)(IEnumerable(Of T), Integer)
 - uid: Wolfgang.Extensions.IEnumerable.IEnumerableExtensions.Shuffle*
   name: Shuffle
   href: api/Wolfgang.Extensions.IEnumerable.IEnumerableExtensions.html#Wolfgang_Extensions_IEnumerable_IEnumerableExtensions_Shuffle_

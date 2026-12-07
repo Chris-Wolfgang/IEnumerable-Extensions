@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Getting Started | Wolfgang.Extensions.IEnumerable Documentation </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Getting Started | Wolfgang.Extensions.IEnumerable Documentation ">
+      
+      
+      <link rel="icon" href="../favicon.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="../toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/Chris-Wolfgang/IEnumerable-Extensions/blob/v1.5.0/docfx_project/docs/getting-started.md/#L1">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Wolfgang.Extensions.IEnumerable">
+            Wolfgang.Extensions.IEnumerable
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+
+      <div class="content">
+        <div class="actionbar">
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="">
+<h1 id="getting-started">Getting Started</h1>
+
+<p>This guide will help you install and start using Wolfgang.Extensions.IEnumerable in your .NET projects.</p>
+<h2 id="installation">Installation</h2>
+<h3 id="via-nuget-package-manager">Via NuGet Package Manager</h3>
+<pre><code class="lang-bash">dotnet add package Wolfgang.Extensions.IEnumerable
+</code></pre>
+<h3 id="via-package-manager-console-visual-studio">Via Package Manager Console (Visual Studio)</h3>
+<pre><code class="lang-powershell">Install-Package Wolfgang.Extensions.IEnumerable
+</code></pre>
+<h3 id="via-nuget-package-manager-ui">Via NuGet Package Manager UI</h3>
+<ol>
+<li>Right-click on your project in Solution Explorer</li>
+<li>Select &quot;Manage NuGet Packages&quot;</li>
+<li>Search for &quot;Wolfgang.Extensions.IEnumerable&quot;</li>
+<li>Click &quot;Install&quot;</li>
+</ol>
+<h2 id="requirements">Requirements</h2>
+<p>The package targets <code>net462</code>, <code>netstandard2.0</code>, <code>net8.0</code>, <code>net10.0</code> and <code>net11.0</code>, so it runs on:</p>
+<ul>
+<li><strong>.NET Framework 4.6.2+</strong></li>
+<li><strong>.NET Standard 2.0</strong> compatible runtimes (.NET Core 2.0+, .NET 5 and later)</li>
+<li><strong>.NET 8, .NET 10 and .NET 11</strong> through their own builds</li>
+</ul>
+<h2 id="basic-usage">Basic Usage</h2>
+<p>After installation, add the using directive to your code:</p>
+<pre><code class="lang-csharp">using Wolfgang.Extensions.IEnumerable;
+</code></pre>
+<h3 id="examples">Examples</h3>
+<h4 id="foreach---terminal-iteration-with-actions">ForEach - Terminal Iteration with Actions</h4>
+<pre><code class="lang-csharp">var numbers = new[] { 1, 2, 3, 4, 5 };
+
+// Print each number
+numbers.ForEach(n =&gt; Console.WriteLine(n));
+
+// Execute complex actions
+var users = GetUsers();
+users.ForEach(user =&gt;
+{
+    user.IsActive = true;
+});
+</code></pre>
+<h4 id="do---passthrough-side-effects">Do - Passthrough Side Effects</h4>
+<pre><code class="lang-csharp">// Log each item as it flows through a pipeline
+var results = items
+    .Where(x =&gt; x.IsActive)
+    .Do(x =&gt; Console.WriteLine($&quot;Processing: {x.Name}&quot;))
+    .Select(x =&gt; x.Transform())
+    .ToList();
+
+// Chain multiple Do calls for debugging
+var output = data
+    .Do(x =&gt; logger.LogDebug($&quot;Before filter: {x}&quot;))
+    .Where(x =&gt; x.Value &gt; 0)
+    .Do(x =&gt; logger.LogDebug($&quot;After filter: {x}&quot;))
+    .ToList();
+</code></pre>
+<h4 id="isempty---check-for-empty-collections">IsEmpty - Check for Empty Collections</h4>
+<pre><code class="lang-csharp">var items = new List&lt;string&gt;();
+
+if (items.IsEmpty())
+{
+    Console.WriteLine(&quot;No items found&quot;);
+}
+
+// Performance-optimized for ICollection&lt;T&gt;
+var numbers = new int[] { };
+bool isEmpty = numbers.IsEmpty(); // Returns true
+</code></pre>
+<h4 id="isnullorempty---safe-null-and-empty-checking">IsNullOrEmpty - Safe Null and Empty Checking</h4>
+<pre><code class="lang-csharp">IEnumerable&lt;string&gt;? data = GetData(); // May return null
+
+if (data.IsNullOrEmpty())
+{
+    Console.WriteLine(&quot;Data is null or empty&quot;);
+    return;
+}
+
+// Safe to use data here
+data.ForEach(item =&gt; Process(item));
+</code></pre>
+<h4 id="none---inverse-of-any">None - Inverse of Any</h4>
+<pre><code class="lang-csharp">var numbers = new[] { 1, 2, 3, 4 };
+
+// Check if sequence has no elements
+var emptyList = new List&lt;int&gt;();
+bool hasNoElements = emptyList.None(); // Returns true
+
+// Check if no elements match a condition
+bool noOddNumbers = numbers.None(n =&gt; n % 2 == 1); // Returns false
+bool noNegatives = numbers.None(n =&gt; n &lt; 0);       // Returns true
+</code></pre>
+<h4 id="partition---round-robin-groups">Partition - Round-Robin Groups</h4>
+<pre><code class="lang-csharp">var numbers = new[] { 1, 2, 3, 4, 5, 6, 7, 8, 9 };
+
+// Exactly 3 groups whose sizes differ by at most one; the source is read once, eagerly
+var groups = numbers.Partition(3);
+// groups[0]: 1, 4, 7   groups[1]: 2, 5, 8   groups[2]: 3, 6, 9
+
+for (var i = 0; i &lt; groups.Count; i++)
+{
+    Console.WriteLine($&quot;Group {i}: {string.Join(&quot;, &quot;, groups[i])}&quot;);
+}
+</code></pre>
+<h4 id="shuffle---randomize-collection-order">Shuffle - Randomize Collection Order</h4>
+<pre><code class="lang-csharp">var deck = new[] { &quot;Ace&quot;, &quot;King&quot;, &quot;Queen&quot;, &quot;Jack&quot;, &quot;10&quot; };
+
+// Create a shuffled copy
+var shuffledDeck = deck.Shuffle();
+
+// Original deck remains unchanged
+foreach (var card in shuffledDeck)
+{
+    Console.WriteLine(card);
+}
+</code></pre>
+<h4 id="toenumerable---hide-the-concrete-collection-type">ToEnumerable - Hide the Concrete Collection Type</h4>
+<pre><code class="lang-csharp">var list = new List&lt;int&gt; { 1, 2, 3 };
+
+// The result is a lazy iterator: `wrapped is List&lt;int&gt;` and `wrapped is ICollection&lt;int&gt;` are both false,
+// so methods with an ICollection&lt;T&gt; fast path take their general (enumerating) path instead.
+IEnumerable&lt;int&gt; wrapped = list.ToEnumerable();
+</code></pre>
+<h2 id="method-chaining">Method Chaining</h2>
+<p>All extension methods can be chained with LINQ and other extension methods:</p>
+<pre><code class="lang-csharp">var numbers = Enumerable.Range(1, 100)
+    .Where(n =&gt; n % 2 == 0)
+    .Do(n =&gt; Console.WriteLine($&quot;Filtered: {n}&quot;))
+    .Shuffle()
+    .Take(10);
+
+if (numbers.None(n =&gt; n &gt; 50))
+{
+    Console.WriteLine(&quot;No numbers greater than 50 in sample&quot;);
+}
+</code></pre>
+<h2 id="performance-considerations">Performance Considerations</h2>
+<h3 id="optimized-for-common-types">Optimized for Common Types</h3>
+<p>The library includes optimizations for common collection types:</p>
+<ul>
+<li><code>IsEmpty()</code> and <code>None()</code> use <code>ICollection&lt;T&gt;.Count</code> when available instead of enumerating</li>
+<li><code>ForEach()</code> delegates to <code>List&lt;T&gt;.ForEach</code> for list instances</li>
+<li><code>Shuffle()</code> copies the source into a <code>T[]</code> once (<code>Array.Copy</code> for arrays, <code>ICollection&lt;T&gt;.CopyTo</code> for collections, <code>ToArray()</code> otherwise) and shuffles that buffer in place</li>
+</ul>
+<h3 id="thread-safety">Thread Safety</h3>
+<ul>
+<li><code>Shuffle()</code> uses thread-safe random number generation
+<ul>
+<li><code>net8.0</code>, <code>net10.0</code> and <code>net11.0</code> builds: <code>Random.Shared</code></li>
+<li><code>net462</code> and <code>netstandard2.0</code> builds: a per-thread <code>Random</code> seeded from the OS random number generator</li>
+</ul>
+</li>
+<li>Each partition returned by <code>Partition()</code> can be enumerated any number of times, from different threads</li>
+</ul>
+<h2 id="error-handling">Error Handling</h2>
+<p>The library follows LINQ conventions for error handling:</p>
+<pre><code class="lang-csharp">// Throws ArgumentNullException
+IEnumerable&lt;int&gt;? nullCollection = null;
+nullCollection.ForEach(x =&gt; Console.WriteLine(x)); // Throws
+
+// IsNullOrEmpty handles null safely
+bool result = nullCollection.IsNullOrEmpty(); // Returns true (no exception)
+
+// None throws on null
+nullCollection.None(); // Throws ArgumentNullException
+</code></pre>
+<h2 id="next-steps">Next Steps</h2>
+<ul>
+<li>Review the <a href="introduction.html">Introduction</a> for a complete overview of features</li>
+<li>See the <a href="https://github.com/Chris-Wolfgang/IEnumerable-Extensions/blob/main/docs/setup.md">Setup Guide</a> for development environment configuration</li>
+<li>Check the API documentation for detailed method signatures and parameters</li>
+<li>Explore the unit tests in the repository for additional usage examples</li>
+</ul>
+<h2 id="support">Support</h2>
+<ul>
+<li><strong>Issues</strong>: Report bugs or request features on <a href="https://github.com/Chris-Wolfgang/IEnumerable-Extensions/issues">GitHub Issues</a></li>
+<li><strong>Source Code</strong>: Available on <a href="https://github.com/Chris-Wolfgang/IEnumerable-Extensions">GitHub</a></li>
+<li><strong>License</strong>: MIT License</li>
+</ul>
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/Chris-Wolfgang/IEnumerable-Extensions/blob/v1.5.0/docfx_project/docs/getting-started.md/#L1" class="edit-link">Edit this page</a>
+        </div>
+
+        <div class="next-article d-print-none border-top" id="nextArticle"></div>
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          Made with DocFX <script>(function(){var r='/';if(window.location.hostname.endsWith('.github.io')){var s=window.location.pathname.split('/').filter(Boolean);if(s.length)r='/'+s[0]+'/';}var t=document.createElement('script');t.src=r+'public/version-picker.js';t.async=true;document.head.appendChild(t);})();</script>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

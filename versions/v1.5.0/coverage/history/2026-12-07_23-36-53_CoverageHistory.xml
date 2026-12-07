@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<coverage version="1.0" date="2026-12-07_23-36-53" tag="">
+  <assembly name="Wolfgang.Extensions.IEnumerable">
+    <class name="Wolfgang.Extensions.IEnumerable.IEnumerableExtensions" coveredlines="84" coverablelines="84" totallines="496" coveredbranches="54" totalbranches="54" coveredcodeelements="14" fullcoveredcodeelements="14" totalcodeelements="14" />
+  </assembly>
+  <assembly name="Wolfgang.Extensions.IEnumerable.Tests.DocExamples">
+    <class name="Wolfgang.Extensions.IEnumerable.Tests.DocExamples.DocExampleTests" coveredlines="70" coverablelines="70" totallines="165" coveredbranches="10" totalbranches="10" coveredcodeelements="9" fullcoveredcodeelements="9" totalcodeelements="9" />
+  </assembly>
+  <assembly name="Wolfgang.Extensions.IEnumerable.Tests.Unit">
+    <class name="Wolfgang.Extensions.IEnumerable.Tests.Unit.ConcurrencyTests" coveredlines="130" coverablelines="130" totallines="237" coveredbranches="22" totalbranches="24" coveredcodeelements="9" fullcoveredcodeelements="9" totalcodeelements="9" />
+    <class name="Wolfgang.Extensions.IEnumerable.Tests.Unit.DoTests" coveredlines="64" coverablelines="64" totallines="155" coveredbranches="8" totalbranches="10" coveredcodeelements="10" fullcoveredcodeelements="10" totalcodeelements="10" />
+    <class name="Wolfgang.Extensions.IEnumerable.Tests.Unit.ForEachTests" coveredlines="31" coverablelines="31" totallines="92" coveredbranches="0" totalbranches="0" coveredcodeelements="6" fullcoveredcodeelements="6" totalcodeelements="6" />
+    <class name="Wolfgang.Extensions.IEnumerable.Tests.Unit.IsEmptyTests" coveredlines="18" coverablelines="18" totallines="62" coveredbranches="0" totalbranches="0" coveredcodeelements="5" fullcoveredcodeelements="5" totalcodeelements="5" />
+    <class name="Wolfgang.Extensions.IEnumerable.Tests.Unit.IsNullOrEmptyTests" coveredlines="18" coverablelines="18" totallines="62" coveredbranches="0" totalbranches="0" coveredcodeelements="5" fullcoveredcodeelements="5" totalcodeelements="5" />
+    <class name="Wolfgang.Extensions.IEnumerable.Tests.Unit.LinqParityTests" coveredlines="145" coverablelines="145" totallines="496" coveredbranches="22" totalbranches="28" coveredcodeelements="50" fullcoveredcodeelements="50" totalcodeelements="50" />
+    <class name="Wolfgang.Extensions.IEnumerable.Tests.Unit.MutationSurvivorTests" coveredlines="22" coverablelines="22" totallines="81" coveredbranches="10" totalbranches="18" coveredcodeelements="5" fullcoveredcodeelements="5" totalcodeelements="5" />
+    <class name="Wolfgang.Extensions.IEnumerable.Tests.Unit.NoneTests" coveredlines="73" coverablelines="73" totallines="193" coveredbranches="0" totalbranches="0" coveredcodeelements="16" fullcoveredcodeelements="16" totalcodeelements="16" />
+    <class name="Wolfgang.Extensions.IEnumerable.Tests.Unit.PartitionTests" coveredlines="64" coverablelines="64" totallines="175" coveredbranches="10" totalbranches="10" coveredcodeelements="10" fullcoveredcodeelements="10" totalcodeelements="10" />
+    <class name="Wolfgang.Extensions.IEnumerable.Tests.Unit.PropertyTests" coveredlines="211" coverablelines="211" totallines="385" coveredbranches="34" totalbranches="34" coveredcodeelements="20" fullcoveredcodeelements="20" totalcodeelements="20" />
+    <class name="Wolfgang.Extensions.IEnumerable.Tests.Unit.ShuffleTests" coveredlines="49" coverablelines="49" totallines="156" coveredbranches="0" totalbranches="0" coveredcodeelements="11" fullcoveredcodeelements="11" totalcodeelements="11" />
+    <class name="Wolfgang.Extensions.IEnumerable.Tests.Unit.ToEnumerableTests" coveredlines="44" coverablelines="44" totallines="132" coveredbranches="2" totalbranches="2" coveredcodeelements="10" fullcoveredcodeelements="10" totalcodeelements="10" />
+    <class name="Wolfgang.Extensions.IEnumerable.Tests.Unit.ZeroAllocationTests" coveredlines="43" coverablelines="43" totallines="147" coveredbranches="13" totalbranches="20" coveredcodeelements="11" fullcoveredcodeelements="11" totalcodeelements="11" />
+  </assembly>
+</coverage>

@@ -16,17 +16,23 @@
       <meta name="docfx:rel" content="../">
       
       
-      <meta name="docfx:docurl" content="https://github.com/Chris-Wolfgang/IEnumerable-Extensions/blob/main/docfx_project/docs/introduction.md/#L1">
+      <meta name="docfx:docurl" content="https://github.com/Chris-Wolfgang/IEnumerable-Extensions/blob/v1.5.0/docfx_project/docs/introduction.md/#L1">
       <meta name="loc:inThisArticle" content="In this article">
       <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
       <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -73,14 +79,24 @@
         <article data-uid="">
 <h1 id="introduction">Introduction</h1>
 
-<p><strong>Wolfgang.Extensions.IEnumerable</strong> is a .NET library that provides a collection of useful extension methods for types that implement <code>IEnumerable&lt;T&gt;</code>.</p>
+<p><strong>Wolfgang.Extensions.IEnumerable</strong> is a .NET library that provides a collection of useful extension methods for types that implement <code>IEnumerable&lt;T&gt;</code>. These extensions enhance the functionality of standard LINQ operations and add commonly-needed utilities that make working with collections more intuitive and efficient.</p>
+<h2 id="purpose">Purpose</h2>
+<p>The library addresses common scenarios when working with collections in .NET that aren't covered by the standard LINQ operators. Whether you need to check if a collection is empty, iterate with side effects, split it into round-robin groups, or randomize elements, this library provides clean, well-tested extension methods that integrate seamlessly with your existing code.</p>
+<h2 id="key-features">Key Features</h2>
+<ul>
+<li><strong>Broad .NET Platform Support</strong>: Targets .NET Framework 4.6.2, .NET Standard 2.0, .NET 8, .NET 10 and .NET 11</li>
+<li><strong>Performance-Optimized</strong>: Implements optimizations for specific collection types (e.g., <code>List&lt;T&gt;</code>, <code>ICollection&lt;T&gt;</code>)</li>
+<li><strong>Well-Documented</strong>: Comprehensive XML documentation with code examples</li>
+<li><strong>Thoroughly Tested</strong>: Extensive unit test coverage ensuring reliability</li>
+<li><strong>MIT Licensed</strong>: Free to use in both open-source and commercial projects</li>
+</ul>
 <h2 id="available-extension-methods">Available Extension Methods</h2>
 <h3 id="foreach">ForEach</h3>
-<p>Executes the specified action on each item in the enumerable. This is a terminal operation that consumes the sequence.</p>
+<p>Executes the specified action on each item in the enumerable, providing a more functional approach to iteration with side effects. This is a terminal operation that consumes the sequence.</p>
 <h3 id="do">Do</h3>
 <p>Executes a side-effect action on each element without transforming the elements. The original items are yielded unchanged, making it ideal for logging, metrics, or debugging within a pipeline.</p>
 <h3 id="isempty">IsEmpty</h3>
-<p>Efficiently determines whether a sequence contains no elements, with optimizations for <code>ICollection&lt;T&gt;</code>.</p>
+<p>Efficiently determines whether a sequence contains no elements, with optimizations for common collection types.</p>
 <h3 id="isnullorempty">IsNullOrEmpty</h3>
 <p>Safely checks whether a sequence is null or contains no elements in a single operation.</p>
 <h3 id="none-two-overloads">None (Two Overloads)</h3>
@@ -88,15 +104,36 @@
 <li><strong>None()</strong>: Determines whether a sequence contains no elements (inverse of <code>Any()</code>)</li>
 <li><strong>None(predicate)</strong>: Determines whether no element of a sequence satisfies a condition (inverse of <code>Any(predicate)</code>)</li>
 </ul>
+<h3 id="partition">Partition</h3>
+<p>Distributes the elements round-robin across a fixed number of groups: item 1 goes to group 0, item 2 to group 1, and item <code>partitionCount + 1</code> back to group 0. The source is enumerated once, eagerly; the result is a read-only list of exactly <code>partitionCount</code> groups whose sizes differ by at most one.</p>
 <h3 id="shuffle">Shuffle</h3>
-<p>Creates a new <code>IEnumerable&lt;T&gt;</code> containing the elements from the source in a random order using the Fisher-Yates shuffle algorithm.</p>
+<p>Creates a new <code>IEnumerable&lt;T&gt;</code> containing the elements from the source in a random order using the Fisher-Yates shuffle algorithm. The result is materialized eagerly — the input is fully consumed before <code>Shuffle</code> returns.</p>
+<h3 id="toenumerable">ToEnumerable</h3>
+<p>Wraps the source in a lazy iterator so that pattern-matching checks (<code>result is List&lt;T&gt;</code>, <code>result is ICollection&lt;T&gt;</code>, <code>result is T[]</code>) return false. Primarily useful in unit tests when you want to exercise the non-<code>ICollection</code> slow path of another extension method.</p>
+<h2 id="design-philosophy">Design Philosophy</h2>
+<p>The library follows these principles:</p>
+<ol>
+<li><strong>Consistency</strong>: Methods follow naming and behavior patterns established by LINQ</li>
+<li><strong>Safety</strong>: Null checks and argument validation prevent runtime errors</li>
+<li><strong>Performance</strong>: Optimized implementations for common collection types</li>
+<li><strong>Clarity</strong>: Clear, descriptive names that communicate intent</li>
+<li><strong>Compatibility</strong>: Wide framework support for maximum usability</li>
+</ol>
+<h2 id="use-cases">Use Cases</h2>
+<p>This library is particularly useful for:</p>
+<ul>
+<li><strong>Application developers</strong> who want cleaner, more expressive collection operations</li>
+<li><strong>Library authors</strong> building on top of .NET's collection framework</li>
+<li><strong>Teams</strong> standardizing on common utility methods across projects</li>
+<li><strong>Projects</strong> requiring both modern and legacy .NET framework support</li>
+</ul>
 <h2 id="getting-started">Getting Started</h2>
 <p>To start using Wolfgang.Extensions.IEnumerable, see the <a href="getting-started.html">Getting Started</a> guide for installation instructions and basic examples.</p>
 
 </article>
 
         <div class="contribution d-print-none">
-          <a href="https://github.com/Chris-Wolfgang/IEnumerable-Extensions/blob/main/docfx_project/docs/introduction.md/#L1" class="edit-link">Edit this page</a>
+          <a href="https://github.com/Chris-Wolfgang/IEnumerable-Extensions/blob/v1.5.0/docfx_project/docs/introduction.md/#L1" class="edit-link">Edit this page</a>
         </div>
 
         <div class="next-article d-print-none border-top" id="nextArticle"></div>

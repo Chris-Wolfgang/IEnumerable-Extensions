@@ -1,0 +1,41 @@
+Summary
+  Generated on: 12/7/2026 - 11:36:53 PM
+  Coverage date: 12/7/2026 - 11:36:48 PM - 12/7/2026 - 11:36:51 PM
+  Parser: MultiReport (2x Cobertura)
+  Assemblies: 3
+  Classes: 15
+  Files: 15
+  Line coverage: 100%
+  Covered lines: 1066
+  Uncovered lines: 0
+  Coverable lines: 1066
+  Total lines: 3034
+  Branch coverage: 88% (185 of 210)
+  Covered branches: 185
+  Total branches: 210
+  Method coverage: 100% (191 of 191)
+  Full method coverage: 100% (191 of 191)
+  Covered methods: 191
+  Fully covered methods: 191
+  Total methods: 191
+
+Wolfgang.Extensions.IEnumerable                                        100%
+  Wolfgang.Extensions.IEnumerable.IEnumerableExtensions                100%
+
+Wolfgang.Extensions.IEnumerable.Tests.DocExamples                      100%
+  Wolfgang.Extensions.IEnumerable.Tests.DocExamples.DocExampleTests    100%
+
+Wolfgang.Extensions.IEnumerable.Tests.Unit                             100%
+  Wolfgang.Extensions.IEnumerable.Tests.Unit.ConcurrencyTests          100%
+  Wolfgang.Extensions.IEnumerable.Tests.Unit.DoTests                   100%
+  Wolfgang.Extensions.IEnumerable.Tests.Unit.ForEachTests              100%
+  Wolfgang.Extensions.IEnumerable.Tests.Unit.IsEmptyTests              100%
+  Wolfgang.Extensions.IEnumerable.Tests.Unit.IsNullOrEmptyTests        100%
+  Wolfgang.Extensions.IEnumerable.Tests.Unit.LinqParityTests           100%
+  Wolfgang.Extensions.IEnumerable.Tests.Unit.MutationSurvivorTests     100%
+  Wolfgang.Extensions.IEnumerable.Tests.Unit.NoneTests                 100%
+  Wolfgang.Extensions.IEnumerable.Tests.Unit.PartitionTests            100%
+  Wolfgang.Extensions.IEnumerable.Tests.Unit.PropertyTests             100%
+  Wolfgang.Extensions.IEnumerable.Tests.Unit.ShuffleTests              100%
+  Wolfgang.Extensions.IEnumerable.Tests.Unit.ToEnumerableTests         100%
+  Wolfgang.Extensions.IEnumerable.Tests.Unit.ZeroAllocationTests       100%

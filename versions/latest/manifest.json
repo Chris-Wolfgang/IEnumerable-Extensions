@@ -1,4 +1,5 @@
 {
+  "docfx_version": "2.82.0+313077c44426d596596696a799f0d672bf347920",
   "source_base_path": "D:/a/IEnumerable-Extensions/IEnumerable-Extensions/docfx_project",
   "xrefmap": "xrefmap.yml",
   "files": [
@@ -32,7 +33,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Wolfgang.Extensions.IEnumerable.IEnumerableExtensions",
-      "Summary": "<p sourcefile=\"api/Wolfgang.Extensions.IEnumerable.IEnumerableExtensions.yml\" sourcestartlinenumber=\"1\">A collection of extension methods for IEnumerable{T}</p>\n"
+      "Summary": "<p sourcefile=\"api/Wolfgang.Extensions.IEnumerable.IEnumerableExtensions.yml\" sourcestartlinenumber=\"1\">A collection of extension methods for <xref href=\"System.Collections.Generic.IEnumerable%601\" data-throw-if-not-resolved=\"false\"></xref></p>\n"
     },
     {
       "type": "ManagedReference",
