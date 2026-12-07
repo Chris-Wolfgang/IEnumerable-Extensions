@@ -19,6 +19,38 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Security
 
+## [1.5.0] - 2026-12-07
+
+### Added
+
+- Mark the package as trimmable and Native AOT compatible (`IsTrimmable`, `IsAotCompatible`); the library uses no reflection, and the trim and AOT analyzers now run on every build. (#268)
+- Ship a `net11.0` build of the package and run the unit tests on .NET 11. (#641)
+- Add `Partition(partitionCount)`, which distributes a sequence round-robin across a fixed number of groups (item 1 to group 0, item 2 to group 1, and so on). (#59)
+
+### Fixed
+
+- The package no longer ships `icon.ico` as a NuGet content file, so `packages.config` and `contentFiles` consumers no longer get an `icon.ico` copied into their project. The package icon (`icon.png`) is unchanged. (#581)
+- The NuGet package no longer asks you to accept its MIT licence when you install it. (#613)
+- `Shuffle` on .NET Framework and the netstandard2.0 build (.NET Core 3.1, .NET 5-7) no longer risks giving two threads the same order: each thread's generator is now seeded from the operating system's random number generator instead of the clock and the thread id. (#642)
+
+### Documentation
+
+- Document in the XML remarks of `IsEmpty` and `IsNullOrEmpty` that a collection is answered from its `Count` without being enumerated, and that any other sequence behaves like `!Any()`. (#529)
+- The NuGet package lists `Partition` among its tags, and the getting-started guide gains a `Partition` example and the `net11.0` target. (#709)
+- Document that on .NET 10 `Shuffle()` is ambiguous with `System.Linq.Enumerable.Shuffle` when both `using System.Linq;` and this library's namespace are imported, and how to call this library's method explicitly. (#508)
+
+### Internal
+
+- Turn off implicit and global usings in the multi-targeted library and test projects so every target framework states its own `using` directives; no behavior change. (#472)
+- Suppress the InspectCode redundant-using finding for `using System.Threading;`, which is required on net462 and netstandard2.0; no behavior change. (#525)
+- Suppress the InspectCode S2245 (pseudo-random generator) finding on the per-thread `Random` that `Shuffle` uses on net462 and netstandard2.0; shuffling is not a security context and the seed comes from the OS cryptographic generator. No behavior change. (#645)
+- Enable package validation against the last published version (1.4.0) so an unintended binary-breaking change fails `dotnet pack`; no change to the shipped API. (#189)
+- Remove the redundant `LangVersion` setting from the project files, move the xunit runner on the net8.0+ test slots to 3.x and list every project in the solution file; no behaviour change. (#582)
+- Remove a redundant null-forgiving operator in the net462/netstandard2.0 random-source path; no behavior change. (#469)
+- Mark one equivalent mutation (`i > 0` versus `i >= 0` in the shuffle loop) as intentionally not killable; no behavior change. (#473)
+- Set the Stryker mutation-score break floor to 79 (the current score is 79.49%) so a pull request that lowers the score fails; the floor only ratchets up. (#513)
+- Raise the Stryker mutation-score break floor from 79 to 95: the score is now 100% locally after killing five surviving mutants and marking three equivalent ones. (#473)
+
 ## [1.4.0] - 2026-06-03
 
 ### Added
@@ -212,7 +244,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fisher-Yates `Shuffle` implementation with thread-safe RNG.
 - Application and NuGet package icons.
 
-[Unreleased]: https://github.com/Chris-Wolfgang/IEnumerable-Extensions/compare/v1.4.0...HEAD
+[Unreleased]: https://github.com/Chris-Wolfgang/IEnumerable-Extensions/compare/v1.5.0...HEAD
+[1.5.0]: https://github.com/Chris-Wolfgang/IEnumerable-Extensions/compare/v1.4.0...v1.5.0
 [1.4.0]: https://github.com/Chris-Wolfgang/IEnumerable-Extensions/compare/v1.3.0...v1.4.0
 [1.3.0]: https://github.com/Chris-Wolfgang/IEnumerable-Extensions/compare/v1.2.1...v1.3.0
 [1.2.1]: https://github.com/Chris-Wolfgang/IEnumerable-Extensions/compare/v1.2.0...v1.2.1
