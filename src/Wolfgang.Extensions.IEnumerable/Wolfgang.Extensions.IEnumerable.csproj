@@ -30,7 +30,7 @@
          so a change that is not trim/AOT-safe fails the Release build (warnings are errors). -->
     <IsTrimmable>true</IsTrimmable>
     <IsAotCompatible>true</IsAotCompatible>
-    <PackageValidationBaselineVersion>1.4.0</PackageValidationBaselineVersion>
+    <PackageValidationBaselineVersion>1.5.0</PackageValidationBaselineVersion>
   </PropertyGroup>
 
   <!-- net11.0 compiles against the Microsoft.NETCore.App.Ref package from NuGet instead of the
