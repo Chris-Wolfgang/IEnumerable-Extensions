@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796664570934,
+  "lastUpdate": 1796701434064,
   "repoUrl": "https://github.com/Chris-Wolfgang/IEnumerable-Extensions",
   "entries": {
     "BenchmarkDotNet": [
@@ -13842,6 +13842,606 @@ window.BENCHMARK_DATA = {
             "value": 3768.534678141276,
             "unit": "ns",
             "range": "± 5.562616956138148"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "210299580+Chris-Wolfgang@users.noreply.github.com",
+            "name": "Chris Wolfgang",
+            "username": "Chris-Wolfgang"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "cdf029df5fe30816c80ecc221c94c386685f2d43",
+          "message": "chore(pack): advance PackageValidation baseline to 1.5.0 (#739)\n\nThe release is on nuget.org, so the next release validates its API surface\nagainst what actually shipped.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-07T22:23:52-05:00",
+          "tree_id": "7f26c37bf0bb3c0e6abbd0733a3b64b9b03bd48b",
+          "url": "https://github.com/Chris-Wolfgang/IEnumerable-Extensions/commit/cdf029df5fe30816c80ecc221c94c386685f2d43"
+        },
+        "date": 1796701431013,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.DoBenchmarks.Foreach_RawLoop(Size: 100)",
+            "value": 28.491686413685482,
+            "unit": "ns",
+            "range": "± 0.011054533008293742"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.DoBenchmarks.Do_Iterator(Size: 100)",
+            "value": 444.50286960601807,
+            "unit": "ns",
+            "range": "± 1.5660226503438035"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.DoBenchmarks.Linq_Select_SideEffect(Size: 100)",
+            "value": 164.05579209327698,
+            "unit": "ns",
+            "range": "± 1.2989710532103755"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.DoBenchmarks.Foreach_RawLoop(Size: 10000)",
+            "value": 2840.051358540853,
+            "unit": "ns",
+            "range": "± 5.4073453831161995"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.DoBenchmarks.Do_Iterator(Size: 10000)",
+            "value": 38955.028788248695,
+            "unit": "ns",
+            "range": "± 306.42019237307994"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.DoBenchmarks.Linq_Select_SideEffect(Size: 10000)",
+            "value": 13214.455032348633,
+            "unit": "ns",
+            "range": "± 82.76305304326453"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.DoBenchmarks.Foreach_RawLoop(Size: 1000000)",
+            "value": 289506.45003255206,
+            "unit": "ns",
+            "range": "± 12270.340244547924"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.DoBenchmarks.Do_Iterator(Size: 1000000)",
+            "value": 3873449.98046875,
+            "unit": "ns",
+            "range": "± 31208.14424753357"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.DoBenchmarks.Linq_Select_SideEffect(Size: 1000000)",
+            "value": 1310853.9778645833,
+            "unit": "ns",
+            "range": "± 2018.9772131772183"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ForEachBenchmarks.Foreach_RawLoop(Size: 100)",
+            "value": 55.5693706770738,
+            "unit": "ns",
+            "range": "± 0.23394078009550018"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ForEachBenchmarks.Extension_OnListAsEnumerable(Size: 100)",
+            "value": 88.74688623348872,
+            "unit": "ns",
+            "range": "± 0.6660305299130859"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ForEachBenchmarks.Extension_OnArrayAsEnumerable(Size: 100)",
+            "value": 136.68546549479166,
+            "unit": "ns",
+            "range": "± 0.16143306058434626"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ForEachBenchmarks.Extension_OnYieldEnumerable(Size: 100)",
+            "value": 129.90931010246277,
+            "unit": "ns",
+            "range": "± 0.639417834668705"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ForEachBenchmarks.Bcl_ListForEach(Size: 100)",
+            "value": 88.82310672601064,
+            "unit": "ns",
+            "range": "± 0.5953702912553229"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ForEachBenchmarks.Linq_ToList_Then_Foreach(Size: 100)",
+            "value": 98.11584238211314,
+            "unit": "ns",
+            "range": "± 1.0847192026316428"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ForEachBenchmarks.Foreach_RawLoop(Size: 10000)",
+            "value": 5475.236666361491,
+            "unit": "ns",
+            "range": "± 4.78923316703396"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ForEachBenchmarks.Extension_OnListAsEnumerable(Size: 10000)",
+            "value": 7562.505355834961,
+            "unit": "ns",
+            "range": "± 59.824525313942104"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ForEachBenchmarks.Extension_OnArrayAsEnumerable(Size: 10000)",
+            "value": 11387.669474283854,
+            "unit": "ns",
+            "range": "± 50.66202292840277"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ForEachBenchmarks.Extension_OnYieldEnumerable(Size: 10000)",
+            "value": 11168.383010864258,
+            "unit": "ns",
+            "range": "± 29.58029045038301"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ForEachBenchmarks.Bcl_ListForEach(Size: 10000)",
+            "value": 7452.442392985026,
+            "unit": "ns",
+            "range": "± 17.595661528851984"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ForEachBenchmarks.Linq_ToList_Then_Foreach(Size: 10000)",
+            "value": 7741.109733581543,
+            "unit": "ns",
+            "range": "± 24.522456528686853"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ForEachBenchmarks.Foreach_RawLoop(Size: 1000000)",
+            "value": 556286.6389973959,
+            "unit": "ns",
+            "range": "± 4096.197034175162"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ForEachBenchmarks.Extension_OnListAsEnumerable(Size: 1000000)",
+            "value": 740947.6119791666,
+            "unit": "ns",
+            "range": "± 3375.710416589482"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ForEachBenchmarks.Extension_OnArrayAsEnumerable(Size: 1000000)",
+            "value": 1123228.1663411458,
+            "unit": "ns",
+            "range": "± 1678.234662622"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ForEachBenchmarks.Extension_OnYieldEnumerable(Size: 1000000)",
+            "value": 1118855.9557291667,
+            "unit": "ns",
+            "range": "± 12641.162003315845"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ForEachBenchmarks.Bcl_ListForEach(Size: 1000000)",
+            "value": 757621.4482421875,
+            "unit": "ns",
+            "range": "± 21634.282383443406"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ForEachBenchmarks.Linq_ToList_Then_Foreach(Size: 1000000)",
+            "value": 1585355.916015625,
+            "unit": "ns",
+            "range": "± 7428.661844277935"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.IsEmptyBenchmarks.Linq_NotAny_EmptyList",
+            "value": 2.983150968949,
+            "unit": "ns",
+            "range": "± 0.022321523427568126"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.IsEmptyBenchmarks.IsEmpty_EmptyList",
+            "value": 1.9210809630652268,
+            "unit": "ns",
+            "range": "± 0.017455918452620265"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.IsEmptyBenchmarks.IsNullOrEmpty_EmptyList",
+            "value": 1.810786588738362,
+            "unit": "ns",
+            "range": "± 0.002155381714452927"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.IsEmptyBenchmarks.None_EmptyList",
+            "value": 1.93573568140467,
+            "unit": "ns",
+            "range": "± 0.0383890546893134"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.IsEmptyBenchmarks.Linq_NotAny_PopulatedList",
+            "value": 3.0082390755414963,
+            "unit": "ns",
+            "range": "± 0.022686320257603903"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.IsEmptyBenchmarks.IsEmpty_PopulatedList",
+            "value": 2.0122080482542515,
+            "unit": "ns",
+            "range": "± 0.12780255081218841"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.IsEmptyBenchmarks.None_PopulatedList",
+            "value": 2.723454656700293,
+            "unit": "ns",
+            "range": "± 0.002952972629326135"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.IsEmptyBenchmarks.Linq_NotAny_EmptyYield",
+            "value": 13.465855260690054,
+            "unit": "ns",
+            "range": "± 0.00592722888637012"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.IsEmptyBenchmarks.IsEmpty_EmptyYield",
+            "value": 12.656505897641182,
+            "unit": "ns",
+            "range": "± 0.016375750644537043"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.IsEmptyBenchmarks.IsNullOrEmpty_EmptyYield",
+            "value": 12.896795699993769,
+            "unit": "ns",
+            "range": "± 0.13407124312295987"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.IsEmptyBenchmarks.None_EmptyYield",
+            "value": 12.726693992813429,
+            "unit": "ns",
+            "range": "± 0.039933381601665756"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.IsEmptyBenchmarks.Linq_NotAny_PopulatedYield",
+            "value": 13.899249891440073,
+            "unit": "ns",
+            "range": "± 0.049462328630187326"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.IsEmptyBenchmarks.IsEmpty_PopulatedYield",
+            "value": 12.996820136904716,
+            "unit": "ns",
+            "range": "± 0.05067194669545765"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.IsEmptyBenchmarks.IsNullOrEmpty_PopulatedYield",
+            "value": 13.04642839729786,
+            "unit": "ns",
+            "range": "± 0.032259325559888904"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.IsEmptyBenchmarks.None_PopulatedYield",
+            "value": 12.97227674225966,
+            "unit": "ns",
+            "range": "± 0.017269337809819256"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.IsNullOrEmptyBenchmarks.ManualNullCheck_Null",
+            "value": 0.2848165271182855,
+            "unit": "ns",
+            "range": "± 0.05546096764001428"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.IsNullOrEmptyBenchmarks.IsNullOrEmpty_Null",
+            "value": 0.2786583968748649,
+            "unit": "ns",
+            "range": "± 0.0036932190427932036"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.IsNullOrEmptyBenchmarks.ManualNullCheck_EmptyList",
+            "value": 0.475163321942091,
+            "unit": "ns",
+            "range": "± 0.025887584585162122"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.IsNullOrEmptyBenchmarks.IsNullOrEmpty_EmptyList",
+            "value": 1.814587127417326,
+            "unit": "ns",
+            "range": "± 0.005495249005340763"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.IsNullOrEmptyBenchmarks.IsNullOrEmpty_PopulatedList",
+            "value": 1.8339766636490822,
+            "unit": "ns",
+            "range": "± 0.005941816716870404"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.IsNullOrEmptyBenchmarks.IsNullOrEmpty_EmptyYield",
+            "value": 12.801278481880823,
+            "unit": "ns",
+            "range": "± 0.04775936103825472"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.IsNullOrEmptyBenchmarks.IsNullOrEmpty_PopulatedYield",
+            "value": 13.01964889963468,
+            "unit": "ns",
+            "range": "± 0.053798514997458975"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.NonePredicateBenchmarks.Linq_NotAny_LateMatch(Size: 100)",
+            "value": 157.03861316045126,
+            "unit": "ns",
+            "range": "± 1.15693701553633"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.NonePredicateBenchmarks.None_LateMatch(Size: 100)",
+            "value": 158.69512462615967,
+            "unit": "ns",
+            "range": "± 1.8663043812201185"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.NonePredicateBenchmarks.Linq_NotAny_NoMatch(Size: 100)",
+            "value": 130.08121784528097,
+            "unit": "ns",
+            "range": "± 0.3721668102505588"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.NonePredicateBenchmarks.None_NoMatch(Size: 100)",
+            "value": 129.1665289402008,
+            "unit": "ns",
+            "range": "± 0.23704633125748845"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.NonePredicateBenchmarks.Linq_NotAny_LateMatch(Size: 10000)",
+            "value": 14239.536193847656,
+            "unit": "ns",
+            "range": "± 193.6935150833158"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.NonePredicateBenchmarks.None_LateMatch(Size: 10000)",
+            "value": 14186.614705403646,
+            "unit": "ns",
+            "range": "± 27.523823706395493"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.NonePredicateBenchmarks.Linq_NotAny_NoMatch(Size: 10000)",
+            "value": 12050.178293863932,
+            "unit": "ns",
+            "range": "± 79.27035201515201"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.NonePredicateBenchmarks.None_NoMatch(Size: 10000)",
+            "value": 12409.01442972819,
+            "unit": "ns",
+            "range": "± 781.6801627475321"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.NonePredicateBenchmarks.Linq_NotAny_LateMatch(Size: 1000000)",
+            "value": 1410608.326171875,
+            "unit": "ns",
+            "range": "± 7469.741667068712"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.NonePredicateBenchmarks.None_LateMatch(Size: 1000000)",
+            "value": 1416623.234375,
+            "unit": "ns",
+            "range": "± 9886.056768577339"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.NonePredicateBenchmarks.Linq_NotAny_NoMatch(Size: 1000000)",
+            "value": 1237572.830078125,
+            "unit": "ns",
+            "range": "± 15855.159422810926"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.NonePredicateBenchmarks.None_NoMatch(Size: 1000000)",
+            "value": 1197100.2369791667,
+            "unit": "ns",
+            "range": "± 14054.72998049213"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.PartitionBenchmarks.Manual_RoundRobin_Array(Size: 100, PartitionCount: 4)",
+            "value": 413.6085500717163,
+            "unit": "ns",
+            "range": "± 1.2762413819729497"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.PartitionBenchmarks.Partition_Array(Size: 100, PartitionCount: 4)",
+            "value": 938.0253823598226,
+            "unit": "ns",
+            "range": "± 3.2269305943910673"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.PartitionBenchmarks.Partition_List(Size: 100, PartitionCount: 4)",
+            "value": 963.3179054260254,
+            "unit": "ns",
+            "range": "± 5.209472009078364"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.PartitionBenchmarks.Partition_Yield(Size: 100, PartitionCount: 4)",
+            "value": 956.6157843271891,
+            "unit": "ns",
+            "range": "± 10.012695870818527"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.PartitionBenchmarks.Manual_RoundRobin_Array(Size: 1000, PartitionCount: 4)",
+            "value": 3783.1945215861,
+            "unit": "ns",
+            "range": "± 14.288630118758546"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.PartitionBenchmarks.Partition_Array(Size: 1000, PartitionCount: 4)",
+            "value": 6401.274080912272,
+            "unit": "ns",
+            "range": "± 89.68053484982661"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.PartitionBenchmarks.Partition_List(Size: 1000, PartitionCount: 4)",
+            "value": 6812.613672892253,
+            "unit": "ns",
+            "range": "± 20.57083033276759"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.PartitionBenchmarks.Partition_Yield(Size: 1000, PartitionCount: 4)",
+            "value": 6464.861684163411,
+            "unit": "ns",
+            "range": "± 14.758166636519801"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.PartitionBenchmarks.Manual_RoundRobin_Array(Size: 10000, PartitionCount: 4)",
+            "value": 37451.33278401693,
+            "unit": "ns",
+            "range": "± 246.1520638214678"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.PartitionBenchmarks.Partition_Array(Size: 10000, PartitionCount: 4)",
+            "value": 62783.03850301107,
+            "unit": "ns",
+            "range": "± 2294.8300313847135"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.PartitionBenchmarks.Partition_List(Size: 10000, PartitionCount: 4)",
+            "value": 63578.44877115885,
+            "unit": "ns",
+            "range": "± 346.3692574315465"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.PartitionBenchmarks.Partition_Yield(Size: 10000, PartitionCount: 4)",
+            "value": 61346.27265421549,
+            "unit": "ns",
+            "range": "± 1449.1620756883872"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ShuffleBenchmarks.Shuffle_Array(Size: 100)",
+            "value": 758.7824579874674,
+            "unit": "ns",
+            "range": "± 4.546190103995709"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ShuffleBenchmarks.Shuffle_List(Size: 100)",
+            "value": 772.5180079142252,
+            "unit": "ns",
+            "range": "± 1.8545309965172891"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ShuffleBenchmarks.Shuffle_ICollectionNotList(Size: 100)",
+            "value": 772.6001494725546,
+            "unit": "ns",
+            "range": "± 3.7160996308212266"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ShuffleBenchmarks.Shuffle_Yield(Size: 100)",
+            "value": 1118.6947682698567,
+            "unit": "ns",
+            "range": "± 5.896753742116665"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ShuffleBenchmarks.Reference_ToArrayThenShuffle(Size: 100)",
+            "value": 548.2176094055176,
+            "unit": "ns",
+            "range": "± 2.581099216755579"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ShuffleBenchmarks.Shuffle_Array(Size: 1000)",
+            "value": 6708.54554494222,
+            "unit": "ns",
+            "range": "± 5.376022219714852"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ShuffleBenchmarks.Shuffle_List(Size: 1000)",
+            "value": 6760.173388163249,
+            "unit": "ns",
+            "range": "± 22.546841918030047"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ShuffleBenchmarks.Shuffle_ICollectionNotList(Size: 1000)",
+            "value": 6783.024269104004,
+            "unit": "ns",
+            "range": "± 12.06283698392657"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ShuffleBenchmarks.Shuffle_Yield(Size: 1000)",
+            "value": 9273.07941945394,
+            "unit": "ns",
+            "range": "± 3.815127186050042"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ShuffleBenchmarks.Reference_ToArrayThenShuffle(Size: 1000)",
+            "value": 5212.963946024577,
+            "unit": "ns",
+            "range": "± 21.430457827530496"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ShuffleBenchmarks.Shuffle_Array(Size: 10000)",
+            "value": 59926.89131673177,
+            "unit": "ns",
+            "range": "± 673.0855988528115"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ShuffleBenchmarks.Shuffle_List(Size: 10000)",
+            "value": 157961.0847981771,
+            "unit": "ns",
+            "range": "± 907.5155219459726"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ShuffleBenchmarks.Shuffle_ICollectionNotList(Size: 10000)",
+            "value": 62746.49204508463,
+            "unit": "ns",
+            "range": "± 253.2306303054209"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ShuffleBenchmarks.Shuffle_Yield(Size: 10000)",
+            "value": 83197.25931803386,
+            "unit": "ns",
+            "range": "± 79.13730265518402"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ShuffleBenchmarks.Reference_ToArrayThenShuffle(Size: 10000)",
+            "value": 44846.58386230469,
+            "unit": "ns",
+            "range": "± 77.33214026724899"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ToEnumerableBenchmarks.Identity_Array",
+            "value": 0.569066962848107,
+            "unit": "ns",
+            "range": "± 0.028801707679270778"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ToEnumerableBenchmarks.ToEnumerable_Array",
+            "value": 26.801110168298084,
+            "unit": "ns",
+            "range": "± 0.022109345315550994"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ToEnumerableBenchmarks.ToEnumerable_List",
+            "value": 27.374725719292957,
+            "unit": "ns",
+            "range": "± 0.28844149400295294"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ToEnumerableBenchmarks.ToEnumerable_Yield",
+            "value": 26.635784377654392,
+            "unit": "ns",
+            "range": "± 0.19403720457318374"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ToEnumerableEnumerationBenchmarks.Enumerate_Array_Baseline",
+            "value": 303.03911622365314,
+            "unit": "ns",
+            "range": "± 0.09958190990094613"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ToEnumerableEnumerationBenchmarks.Enumerate_Array_ViaToEnumerable",
+            "value": 3354.5973358154297,
+            "unit": "ns",
+            "range": "± 35.86033114367924"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ToEnumerableEnumerationBenchmarks.Enumerate_List_Baseline",
+            "value": 552.126174290975,
+            "unit": "ns",
+            "range": "± 0.4135521503445258"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEnumerable.Benchmarks.ToEnumerableEnumerationBenchmarks.Enumerate_List_ViaToEnumerable",
+            "value": 3621.553512573242,
+            "unit": "ns",
+            "range": "± 18.719529215503808"
           }
         ]
       }
