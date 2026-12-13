@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796537720466,
+  "lastUpdate": 1797142696180,
   "repoUrl": "https://github.com/Chris-Wolfgang/IEnumerable-Extensions",
   "entries": {
     "Mutation score": [
@@ -264,6 +264,33 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/Chris-Wolfgang/IEnumerable-Extensions/commit/e7810905a4edd0a2fc014b17cbfda09db37f5225"
         },
         "date": 1796537717512,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "Mutation score (tests/Wolfgang.Extensions.IEnumerable.Tests.Unit)",
+            "value": 100,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Chris Wolfgang",
+            "username": "Chris-Wolfgang",
+            "email": "210299580+Chris-Wolfgang@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "cdf029df5fe30816c80ecc221c94c386685f2d43",
+          "message": "chore(pack): advance PackageValidation baseline to 1.5.0 (#739)\n\nThe release is on nuget.org, so the next release validates its API surface\nagainst what actually shipped.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-08T03:23:52Z",
+          "url": "https://github.com/Chris-Wolfgang/IEnumerable-Extensions/commit/cdf029df5fe30816c80ecc221c94c386685f2d43"
+        },
+        "date": 1797142690540,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
