@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797142696180,
+  "lastUpdate": 1797747326053,
   "repoUrl": "https://github.com/Chris-Wolfgang/IEnumerable-Extensions",
   "entries": {
     "Mutation score": [
@@ -291,6 +291,33 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/Chris-Wolfgang/IEnumerable-Extensions/commit/cdf029df5fe30816c80ecc221c94c386685f2d43"
         },
         "date": 1797142690540,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "Mutation score (tests/Wolfgang.Extensions.IEnumerable.Tests.Unit)",
+            "value": 100,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]",
+            "email": "49699333+dependabot[bot]@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "b35b090b700c1373797ae1c38fdeb9e64643e011",
+          "message": "Bump Microsoft.VisualStudio.Threading.Analyzers from 18.12.1 to 18.13.4 (#746)\n\n---\nupdated-dependencies:\n- dependency-name: Microsoft.VisualStudio.Threading.Analyzers\n  dependency-version: 18.13.4\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\nCo-authored-by: Chris Wolfgang <210299580+Chris-Wolfgang@users.noreply.github.com>",
+          "timestamp": "2026-12-14T02:29:40Z",
+          "url": "https://github.com/Chris-Wolfgang/IEnumerable-Extensions/commit/b35b090b700c1373797ae1c38fdeb9e64643e011"
+        },
+        "date": 1797747320377,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
